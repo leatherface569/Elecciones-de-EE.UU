@@ -41,6 +41,7 @@
             this.lblResultado = new System.Windows.Forms.Label();
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.btnReiniciar = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvA)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvB)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -58,7 +59,7 @@
             // dgvB
             // 
             this.dgvB.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvB.Location = new System.Drawing.Point(856, 211);
+            this.dgvB.Location = new System.Drawing.Point(851, 211);
             this.dgvB.Name = "dgvB";
             this.dgvB.Size = new System.Drawing.Size(240, 150);
             this.dgvB.TabIndex = 1;
@@ -141,7 +142,7 @@
             // lblResultado
             // 
             this.lblResultado.AutoSize = true;
-            this.lblResultado.Location = new System.Drawing.Point(557, 426);
+            this.lblResultado.Location = new System.Drawing.Point(507, 410);
             this.lblResultado.Name = "lblResultado";
             this.lblResultado.Size = new System.Drawing.Size(35, 13);
             this.lblResultado.TabIndex = 12;
@@ -167,11 +168,22 @@
             this.pictureBox1.TabIndex = 7;
             this.pictureBox1.TabStop = false;
             // 
+            // btnReiniciar
+            // 
+            this.btnReiniciar.Location = new System.Drawing.Point(560, 224);
+            this.btnReiniciar.Name = "btnReiniciar";
+            this.btnReiniciar.Size = new System.Drawing.Size(75, 23);
+            this.btnReiniciar.TabIndex = 13;
+            this.btnReiniciar.Text = "Reiniciar";
+            this.btnReiniciar.UseVisualStyleBackColor = true;
+            this.btnReiniciar.Click += new System.EventHandler(this.btnReiniciar_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1231, 637);
+            this.Controls.Add(this.btnReiniciar);
             this.Controls.Add(this.lblResultado);
             this.Controls.Add(this.btnProximo);
             this.Controls.Add(this.txtPuntos);
@@ -211,6 +223,7 @@
         private System.Windows.Forms.TextBox txtPuntos;
         private System.Windows.Forms.Button btnProximo;
         private System.Windows.Forms.Label lblResultado;
+        private System.Windows.Forms.Button btnReiniciar;
     }
 }
 

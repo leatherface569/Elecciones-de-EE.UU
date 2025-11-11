@@ -138,6 +138,10 @@ namespace Elecciones_de_EE.UU
 
             votos[estado] = puntos;
             ActualizarTabla(dgv, votos);
+
+            cmbEstados.Items.Remove(estado);
+            txtPuntos.Clear();
+
             CalcularGanador();
         }
 
@@ -158,6 +162,9 @@ namespace Elecciones_de_EE.UU
                 string estado = dgv.CurrentRow.Cells[0].Value.ToString();
                 votos.Remove(estado);
                 ActualizarTabla(dgv, votos);
+
+                if (!cmbEstados.Items.Contains(estado))
+                    cmbEstados.Items.Add(estado);
             }
         }
         void ActualizarTabla(DataGridView dgv, Dictionary<string, int> votos)
@@ -219,5 +226,23 @@ namespace Elecciones_de_EE.UU
             CalcularGanador();
         }
 
-    }
+        private void btnReiniciar_Click(object sender, EventArgs e)
+        {
+            {
+                Republicanos.Clear();
+                Democratas.Clear();
+
+                dgvA.Rows.Clear();
+                dgvB.Rows.Clear();
+
+                cmbEstados.Items.Clear();
+                txtPuntos.Clear();
+                lblResultado.Text = "Aún no hay ganador.";
+
+                CargarEstados();
+
+                MessageBox.Show("La elección se ha reiniciado. ¡Empieza una nueva ronda!");
+            }
+        }
+   }
 }
